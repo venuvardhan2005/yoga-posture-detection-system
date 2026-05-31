@@ -1,0 +1,4 @@
+yogaenv/
+__pycache__/
+*.pyc
+.vscode/
