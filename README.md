@@ -2,12 +2,7 @@
 
 ## Project Team
 
-### Team Members
 
-* T. G. Manikanta
-* P. Venu Vardhan Shetty
-* Kamatam Sai Ganesh
-* Rohit
 
 ### Project Guide
 
